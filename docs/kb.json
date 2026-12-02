@@ -1,0 +1,1027 @@
+{
+"sources": {
+"ppi": {
+"title": "IRDAI Master Circular on Protection of Policyholders’ Interests, 2024 (5 Sep 2024, official PDF)",
+"url": "https://irdai.gov.in/documents/37343/365525/%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%B8%E0%A5%80%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AE%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0+%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%2C+2024+_+Master+Circular+on+Protection+of+Policyholders%27+interests+2024.pdf/2bc6a186-5c96-461b-2946-89945b9d488c?download=true&t=1737118636654&version=5.1"
+},
+"ppi2": {
+"title": "Master Circular on Protection of Policyholders’ Interests, 2024 (plain-language summary with text)",
+"url": "https://indiainsurances.com/law/irdai-ppi-mc-2024"
+},
+"hl": {
+"title": "IRDAI Master Circular on Health Insurance Business, 29 May 2024 (text)",
+"url": "https://taxguru.in/corporate-law/master-circular-irdai-insurance-productsregulations-2024health-insurance.html"
+},
+"gt": {
+"title": "Grant Thornton: Regulatory updates in insurance, Apr-Jul 2024",
+"url": "https://www.grantthornton.in/globalassets/1.-member-firms/india/assets/pdfs/regulatory_updates_insurance_april_july_2024.pdf"
+},
+"ombf": {
+"title": "IRDAI: FAQs on Insurance Ombudsman Rules 2017",
+"url": "https://irdai.gov.in/documents/37343/379608/FAQ%E2%80%99s+on+Insurance+Ombudsman+Rules+2017.pdf/37bc4077-6906-91ad-fb49-6c0e733b3e0d?download=true&t=1640147675026&version=3.0"
+},
+"ombr": {
+"title": "Insurance Ombudsman Rules, 2017 (India Code)",
+"url": "https://www.indiacode.nic.in/ViewFileUploaded?file=Ins.+Ombudsman+Rules%2C+2017.pdf&path=AC_CEN_2_45_00001_199941_1517807320115%2Frulesindividualfile%2F"
+},
+"sec45": {
+"title": "Insurance Act 1938, Section 45 (policy not to be called in question)",
+"url": "https://legislations.in/central/1938/the-insurance-act-1938/section-45"
+},
+"sec45i": {
+"title": "IRDAI circular: Applicability of Section 45 in various scenarios (28 Oct 2015)",
+"url": "https://irdai.gov.in/documents/37343/366029/Applicability+of+provisions+of+Sec+45+of+Insurance+Act+1938+in+various.pdf/2308203e-6d04-0d3d-b413-78e8678f702f?download=true&t=1665040952277&version=1.1"
+},
+"griev": {
+"title": "IRDAI Grievance Redressal System Handbook",
+"url": "https://irdai.gov.in/documents/38105/41843/Grievance+Redressal+System+Handbook.pdf/aa18899a-ff58-69bd-53eb-bc13fb00597e?download=true&t=1631769637686&version=1.1"
+},
+"iii": {
+"title": "Insurance Institute of India: IC-38 Insurance Agents syllabus",
+"url": "https://www.insuranceinstituteofindia.com/documents/10156/f349d15a-b6e8-474b-91ba-159017c1ccd1"
+},
+"iiia": {
+"title": "Insurance Institute of India: IC-38 study material downloads (English, Hindi, Marathi)",
+"url": "https://www.insuranceinstituteofindia.com/agents1"
+},
+"iiil": {
+"title": "Insurance Institute of India: IC-38 Insurance Agents - Life (course book)",
+"url": "https://www.insuranceinstituteofindia.com/downloads/IC38/ALEnglish.pdf"
+},
+"lic": {
+"title": "LIC of India brochure quoting Section 45 as amended in 2015",
+"url": "https://licindia.in/documents/20121/109134/brochure-eng.pdf/154db304-07e8-ee06-61ce-ef358ffbb9b2?t=1669020868643"
+}
+},
+"chunks": [
+{
+"id": "free-look-life:en",
+"fact": "free-look-life",
+"lang": "en",
+"title": "Free look period (life insurance)",
+"text": "For a life policy with a term of one year or more you get a 30 day free look period from the date you receive the policy document. You can return the policy in that time for any reason and the insurer must accept. The refund (less only proportionate risk premium, medical exam cost and stamp duty) is due within 7 days; if late, the insurer pays interest at bank rate plus 2 percent.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "free-look-life:hi",
+"fact": "free-look-life",
+"lang": "hi",
+"title": "फ्री लुक पीरियड (जीवन बीमा)",
+"text": "एक साल या उससे ज्यादा अवधि की जीवन बीमा पॉलिसी में पॉलिसी दस्तावेज़ मिलने की तारीख से 30 दिन का फ्री लुक पीरियड मिलता है। इस दौरान आप किसी भी कारण से पॉलिसी लौटा सकते हैं और बीमा कंपनी को मानना होगा। रिफंड (सिर्फ आनुपातिक जोखिम प्रीमियम, मेडिकल जांच खर्च और स्टाम्प ड्यूटी कटकर) 7 दिन में देना होता है; देर होने पर कंपनी बैंक रेट प्लस 2 प्रतिशत ब्याज देती है।",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "free-look-life:mr",
+"fact": "free-look-life",
+"lang": "mr",
+"title": "फ्री लुक कालावधी (जीवन विमा)",
+"text": "एक वर्ष किंवा अधिक मुदतीच्या जीवन विमा पॉलिसीमध्ये पॉलिसी कागदपत्र मिळाल्याच्या तारखेपासून 30 दिवसांचा फ्री लुक कालावधी मिळतो. या काळात तुम्ही कोणत्याही कारणाने पॉलिसी परत करू शकता आणि विमा कंपनीने ती स्वीकारली पाहिजे. परतावा (फक्त प्रमाणशीर जोखीम हप्ता, वैद्यकीय तपासणी खर्च आणि मुद्रांक शुल्क वजा करून) 7 दिवसांत द्यावा लागतो; उशीर झाल्यास कंपनी बँक दर अधिक 2 टक्के व्याज देते.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "free-look-health:en",
+"fact": "free-look-health",
+"lang": "en",
+"title": "Free look period (health insurance)",
+"text": "Health policies also have a 30 day free look period from receipt of the policy document. If you do not like any term you can cancel the policy. This option applies to policies with a term of one year or more.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "free-look-health:hi",
+"fact": "free-look-health",
+"lang": "hi",
+"title": "फ्री लुक पीरियड (स्वास्थ्य बीमा)",
+"text": "स्वास्थ्य बीमा पॉलिसी में भी पॉलिसी दस्तावेज़ मिलने से 30 दिन का फ्री लुक पीरियड होता है। कोई शर्त पसंद न आए तो आप पॉलिसी रद्द कर सकते हैं। यह सुविधा एक साल या उससे अधिक अवधि की पॉलिसी पर लागू है।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "free-look-health:mr",
+"fact": "free-look-health",
+"lang": "mr",
+"title": "फ्री लुक कालावधी (आरोग्य विमा)",
+"text": "आरोग्य विमा पॉलिसीलाही पॉलिसी कागदपत्र मिळाल्यापासून 30 दिवसांचा फ्री लुक कालावधी असतो. एखादी अट आवडली नाही तर तुम्ही पॉलिसी रद्द करू शकता. ही सुविधा एक वर्ष किंवा अधिक मुदतीच्या पॉलिसींसाठी आहे.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "grace-period:en",
+"fact": "grace-period",
+"lang": "en",
+"title": "Grace period for premium",
+"text": "If you miss a premium due date, the grace period is 15 days for monthly premiums and 30 days for quarterly, half-yearly or annual premiums. The policy stays in force during the grace period. If you renew within it, credits such as no claim bonus, waiting periods served and the moratorium period are protected.",
+"sources": [
+"ppi",
+"ppi2",
+"hl"
+]
+},
+{
+"id": "grace-period:hi",
+"fact": "grace-period",
+"lang": "hi",
+"title": "प्रीमियम का ग्रेस पीरियड",
+"text": "प्रीमियम की देय तारीख चूक जाए तो मासिक प्रीमियम पर 15 दिन और तिमाही, छमाही या वार्षिक प्रीमियम पर 30 दिन का ग्रेस पीरियड मिलता है। ग्रेस पीरियड में पॉलिसी चालू रहती है। इसी में नवीनीकरण करने पर नो क्लेम बोनस, पूरा हो चुका वेटिंग पीरियड और मोराटोरियम अवधि जैसे लाभ सुरक्षित रहते हैं।",
+"sources": [
+"ppi",
+"ppi2",
+"hl"
+]
+},
+{
+"id": "grace-period:mr",
+"fact": "grace-period",
+"lang": "mr",
+"title": "हप्त्याचा ग्रेस कालावधी",
+"text": "हप्त्याची देय तारीख चुकली तर मासिक हप्त्यासाठी 15 दिवस आणि तिमाही, सहामाही किंवा वार्षिक हप्त्यासाठी 30 दिवसांचा ग्रेस कालावधी मिळतो. ग्रेस कालावधीत पॉलिसी चालू राहते. त्यातच नूतनीकरण केल्यास नो क्लेम बोनस, पूर्ण झालेला प्रतीक्षा कालावधी आणि मोरॅटोरियम कालावधी असे फायदे सुरक्षित राहतात.",
+"sources": [
+"ppi",
+"ppi2",
+"hl"
+]
+},
+{
+"id": "moratorium-health:en",
+"fact": "moratorium-health",
+"lang": "en",
+"title": "Moratorium period in health insurance",
+"text": "After 60 months (5 years) of continuous coverage, a health insurance claim cannot be contested on grounds of non-disclosure or misrepresentation, except for established fraud. Earlier the period was 8 years. Coverage under ported and migrated policies counts towards the 60 months.",
+"sources": [
+"hl",
+"gt"
+]
+},
+{
+"id": "moratorium-health:hi",
+"fact": "moratorium-health",
+"lang": "hi",
+"title": "स्वास्थ्य बीमा में मोराटोरियम अवधि",
+"text": "लगातार 60 महीने (5 साल) कवरेज पूरा होने के बाद, स्वास्थ्य बीमा क्लेम को जानकारी छिपाने या गलत जानकारी के आधार पर चुनौती नहीं दी जा सकती, सिर्फ सिद्ध धोखाधड़ी को छोड़कर। पहले यह अवधि 8 साल थी। पोर्ट या माइग्रेट की गई पॉलिसियों की अवधि भी इन 60 महीनों में गिनी जाती है।",
+"sources": [
+"hl",
+"gt"
+]
+},
+{
+"id": "moratorium-health:mr",
+"fact": "moratorium-health",
+"lang": "mr",
+"title": "आरोग्य विम्यातील मोरॅटोरियम कालावधी",
+"text": "सलग 60 महिने (5 वर्षे) कव्हरेज पूर्ण झाल्यानंतर, आरोग्य विमा क्लेमला माहिती लपवल्याच्या किंवा चुकीची माहिती दिल्याच्या कारणावरून आव्हान देता येत नाही, फक्त सिद्ध झालेली फसवणूक वगळता. पूर्वी हा कालावधी 8 वर्षांचा होता. पोर्ट किंवा माइग्रेट केलेल्या पॉलिसींचा कालावधीही या 60 महिन्यांत मोजला जातो.",
+"sources": [
+"hl",
+"gt"
+]
+},
+{
+"id": "ped-waiting:en",
+"fact": "ped-waiting",
+"lang": "en",
+"title": "Waiting period for pre-existing diseases",
+"text": "A pre-existing disease (PED) is a condition you already had before buying the policy. Under the 2024 rules the maximum waiting period for PED cover was cut from 48 months to 36 months. Waiting periods you have already served are carried forward when you port or migrate a policy.",
+"sources": [
+"gt",
+"hl"
+]
+},
+{
+"id": "ped-waiting:hi",
+"fact": "ped-waiting",
+"lang": "hi",
+"title": "पहले से मौजूद बीमारियों का वेटिंग पीरियड",
+"text": "पहले से मौजूद बीमारी (PED) वह है जो पॉलिसी लेने से पहले से आपको थी। 2024 के नियमों में PED कवर के लिए अधिकतम वेटिंग पीरियड 48 महीने से घटाकर 36 महीने कर दिया गया। पॉलिसी पोर्ट या माइग्रेट करने पर पूरा हो चुका वेटिंग पीरियड साथ आता है।",
+"sources": [
+"gt",
+"hl"
+]
+},
+{
+"id": "ped-waiting:mr",
+"fact": "ped-waiting",
+"lang": "mr",
+"title": "आधीपासून असलेल्या आजारांचा प्रतीक्षा कालावधी",
+"text": "आधीपासून असलेला आजार (PED) म्हणजे पॉलिसी घेण्यापूर्वीपासून तुम्हाला असलेली स्थिती. 2024 च्या नियमांनुसार PED कव्हरसाठी कमाल प्रतीक्षा कालावधी 48 महिन्यांवरून 36 महिने करण्यात आला. पॉलिसी पोर्ट किंवा माइग्रेट केल्यास पूर्ण झालेला प्रतीक्षा कालावधी सोबत येतो.",
+"sources": [
+"gt",
+"hl"
+]
+},
+{
+"id": "cashless-timelines:en",
+"fact": "cashless-timelines",
+"lang": "en",
+"title": "Cashless claim timelines",
+"text": "The insurer must decide a cashless authorisation request immediately and within one hour. The final authorisation on discharge must be given within three hours of the hospital's request. If the insurer is later than three hours, the extra amount charged by the hospital is borne by the insurer from shareholders' funds, and the patient must not be made to wait for discharge.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "cashless-timelines:hi",
+"fact": "cashless-timelines",
+"lang": "hi",
+"title": "कैशलेस क्लेम की समय सीमा",
+"text": "बीमा कंपनी को कैशलेस अनुमति का अनुरोध तुरंत और अधिकतम एक घंटे में तय करना होता है। डिस्चार्ज पर अंतिम अनुमति अस्पताल के अनुरोध के तीन घंटे के भीतर देनी होती है। तीन घंटे से देर होने पर अस्पताल का अतिरिक्त खर्च बीमा कंपनी शेयरधारकों के फंड से उठाती है और मरीज को डिस्चार्ज के लिए रुकवाया नहीं जा सकता।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "cashless-timelines:mr",
+"fact": "cashless-timelines",
+"lang": "mr",
+"title": "कॅशलेस क्लेमच्या वेळेच्या मर्यादा",
+"text": "विमा कंपनीने कॅशलेस मंजुरीची विनंती तात्काळ आणि जास्तीत जास्त एका तासात ठरवली पाहिजे. डिस्चार्जच्या वेळी अंतिम मंजुरी रुग्णालयाच्या विनंतीनंतर तीन तासांत द्यावी लागते. तीन तासांपेक्षा उशीर झाल्यास रुग्णालयाने लावलेली अतिरिक्त रक्कम विमा कंपनी भागधारकांच्या निधीतून भरते आणि रुग्णाला डिस्चार्जसाठी थांबवता येत नाही.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "cancel-health:en",
+"fact": "cancel-health",
+"lang": "en",
+"title": "Cancelling a health policy",
+"text": "A policyholder can cancel an indemnity health policy at any time during the term by giving 7 days written notice. The premium for the unexpired period is refunded as per the insurer's policy terms. This is separate from the 30 day free look right.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "cancel-health:hi",
+"fact": "cancel-health",
+"lang": "hi",
+"title": "स्वास्थ्य पॉलिसी रद्द करना",
+"text": "पॉलिसीधारक अवधि के दौरान कभी भी 7 दिन का लिखित नोटिस देकर इंडेम्निटी स्वास्थ्य पॉलिसी रद्द कर सकता है। बिना उपयोग की अवधि का प्रीमियम बीमा कंपनी की पॉलिसी शर्तों के अनुसार लौटाया जाता है। यह 30 दिन के फ्री लुक अधिकार से अलग है।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "cancel-health:mr",
+"fact": "cancel-health",
+"lang": "mr",
+"title": "आरोग्य पॉलिसी रद्द करणे",
+"text": "पॉलिसीधारक मुदतीत कधीही 7 दिवसांची लेखी नोटीस देऊन इंडेम्निटी आरोग्य पॉलिसी रद्द करू शकतो. न वापरलेल्या कालावधीचा हप्ता विमा कंपनीच्या पॉलिसी अटींनुसार परत केला जातो. हे 30 दिवसांच्या फ्री लुक हक्कापेक्षा वेगळे आहे.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "renewal-health:en",
+"fact": "renewal-health",
+"lang": "en",
+"title": "Renewal of health insurance",
+"text": "A health policy is renewable. The insurer cannot refuse renewal because you made claims in earlier years, except in cases of established fraud, non-disclosure or misrepresentation. Fresh underwriting is not allowed unless you ask for a higher sum insured, and then only for the increase.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "renewal-health:hi",
+"fact": "renewal-health",
+"lang": "hi",
+"title": "स्वास्थ्य बीमा का नवीनीकरण",
+"text": "स्वास्थ्य पॉलिसी का नवीनीकरण होता रहता है। पिछले सालों में क्लेम करने के कारण बीमा कंपनी नवीनीकरण से मना नहीं कर सकती, सिर्फ सिद्ध धोखाधड़ी, जानकारी छिपाने या गलत जानकारी के मामलों को छोड़कर। बीमित राशि बढ़ाने का अनुरोध न हो तो नई अंडरराइटिंग नहीं हो सकती, और बढ़ाने पर भी सिर्फ बढ़े हुए हिस्से के लिए।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "renewal-health:mr",
+"fact": "renewal-health",
+"lang": "mr",
+"title": "आरोग्य विम्याचे नूतनीकरण",
+"text": "आरोग्य पॉलिसीचे नूतनीकरण होत राहते. मागील वर्षांत क्लेम केल्यामुळे विमा कंपनी नूतनीकरण नाकारू शकत नाही, फक्त सिद्ध फसवणूक, माहिती लपवणे किंवा चुकीची माहिती देणे यांचे प्रकरण वगळता. विमा रक्कम वाढवण्याची विनंती नसेल तर नवीन अंडररायटिंग करता येत नाही, आणि वाढवली तरी फक्त वाढीव भागासाठी.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "portability:en",
+"fact": "portability",
+"lang": "en",
+"title": "Portability and migration of health policy",
+"text": "You can port your health policy to another insurer, or migrate to another plan of the same insurer, and carry over credits: sum insured, no claim bonus, specific waiting periods, pre-existing disease waiting period and moratorium period. Credits carry over to the extent of the earlier sum insured. Portability requests go through the IIB portal with fixed timelines for both insurers.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "portability:hi",
+"fact": "portability",
+"lang": "hi",
+"title": "स्वास्थ्य पॉलिसी की पोर्टेबिलिटी और माइग्रेशन",
+"text": "आप स्वास्थ्य पॉलिसी दूसरी बीमा कंपनी में पोर्ट कर सकते हैं या उसी कंपनी के दूसरे प्लान में माइग्रेट कर सकते हैं, और बीमित राशि, नो क्लेम बोनस, विशिष्ट वेटिंग पीरियड, PED वेटिंग पीरियड और मोराटोरियम अवधि जैसे लाभ साथ ले जा सकते हैं। ये लाभ पिछली बीमित राशि की सीमा तक ही आते हैं। पोर्टेबिलिटी अनुरोध IIB पोर्टल से होते हैं और दोनों कंपनियों के लिए समय सीमा तय है।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "portability:mr",
+"fact": "portability",
+"lang": "mr",
+"title": "आरोग्य पॉलिसीची पोर्टेबिलिटी आणि माइग्रेशन",
+"text": "तुम्ही आरोग्य पॉलिसी दुसऱ्या विमा कंपनीकडे पोर्ट करू शकता किंवा त्याच कंपनीच्या दुसऱ्या प्लॅनमध्ये माइग्रेट करू शकता आणि विमा रक्कम, नो क्लेम बोनस, विशिष्ट प्रतीक्षा कालावधी, PED प्रतीक्षा कालावधी आणि मोरॅटोरियम कालावधी असे फायदे सोबत नेऊ शकता. हे फायदे आधीच्या विमा रकमेच्या मर्यादेपर्यंतच मिळतात. पोर्टेबिलिटी विनंत्या IIB पोर्टलवरून होतात आणि दोन्ही कंपन्यांसाठी कालमर्यादा ठरलेली आहे.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "no-claim-bonus:en",
+"fact": "no-claim-bonus",
+"lang": "en",
+"title": "No claim bonus in health insurance",
+"text": "An insurer may reward policyholders who do not claim with a no claim bonus. At each renewal it is given in the form the policyholder chooses: a cumulative bonus (higher sum insured without extra premium) or a discount on the renewal premium.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "no-claim-bonus:hi",
+"fact": "no-claim-bonus",
+"lang": "hi",
+"title": "स्वास्थ्य बीमा में नो क्लेम बोनस",
+"text": "क्लेम न करने वाले पॉलिसीधारकों को बीमा कंपनी नो क्लेम बोनस दे सकती है। हर नवीनीकरण पर यह पॉलिसीधारक की पसंद के रूप में मिलता है: कम्युलेटिव बोनस (बिना अतिरिक्त प्रीमियम के बीमित राशि में बढ़ोतरी) या नवीनीकरण प्रीमियम में छूट।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "no-claim-bonus:mr",
+"fact": "no-claim-bonus",
+"lang": "mr",
+"title": "आरोग्य विम्यात नो क्लेम बोनस",
+"text": "क्लेम न करणाऱ्या पॉलिसीधारकांना विमा कंपनी नो क्लेम बोनस देऊ शकते. प्रत्येक नूतनीकरणाच्या वेळी तो पॉलिसीधारकाच्या निवडीनुसार मिळतो: कम्युलेटिव्ह बोनस (अतिरिक्त हप्त्याशिवाय विमा रक्कम वाढ) किंवा नूतनीकरण हप्त्यात सवलत.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "multiple-policies:en",
+"fact": "multiple-policies",
+"lang": "en",
+"title": "Claiming when you have several health policies",
+"text": "If you hold more than one health policy you choose which one to claim under. That insurer becomes the primary insurer. If its cover is less than the admissible claim, it coordinates with your other insurers to settle the balance without hassle to you.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "multiple-policies:hi",
+"fact": "multiple-policies",
+"lang": "hi",
+"title": "कई स्वास्थ्य पॉलिसी होने पर क्लेम",
+"text": "अगर आपके पास एक से ज्यादा स्वास्थ्य पॉलिसी हैं तो आप तय करते हैं कि किसके तहत क्लेम करना है। वह कंपनी प्राइमरी बीमाकर्ता बन जाती है। उसका कवर मान्य क्लेम से कम पड़े तो वह आपकी दूसरी कंपनियों से तालमेल करके बाकी राशि का निपटारा करती है, आपको परेशान किए बिना।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "multiple-policies:mr",
+"fact": "multiple-policies",
+"lang": "mr",
+"title": "अनेक आरोग्य पॉलिसी असताना क्लेम",
+"text": "तुमच्याकडे एकापेक्षा जास्त आरोग्य पॉलिसी असतील तर कोणत्या पॉलिसीखाली क्लेम करायचा ते तुम्ही ठरवता. ती कंपनी प्राथमिक विमाकर्ता होते. तिचे कव्हर मान्य क्लेमपेक्षा कमी पडले तर ती तुमच्या इतर कंपन्यांशी समन्वय साधून उर्वरित रक्कम तुम्हाला त्रास न देता निकाली काढते.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "death-claim-timeline:en",
+"fact": "death-claim-timeline",
+"lang": "en",
+"title": "Life insurance death claim timelines",
+"text": "Under the 2024 master circular a death claim must be settled within 15 days of intimation, or within 45 days if it needs investigation. Surrender and partial withdrawal are due within 7 days of the request. If the insurer is late it must pay interest at bank rate plus 2 percent from the date of intimation, on its own. Verify the latest timelines on the IRDAI site before relying on them.",
+"sources": [
+"ppi2"
+]
+},
+{
+"id": "death-claim-timeline:hi",
+"fact": "death-claim-timeline",
+"lang": "hi",
+"title": "जीवन बीमा मृत्यु दावे की समय सीमा",
+"text": "2024 के मास्टर सर्कुलर के अनुसार मृत्यु दावे का निपटारा सूचना की तारीख से 15 दिन में करना होता है, और जांच जरूरी हो तो 45 दिन में। सरेंडर और आंशिक निकासी अनुरोध के 7 दिन में देय है। देर होने पर बीमा कंपनी को सूचना की तारीख से बैंक रेट प्लस 2 प्रतिशत ब्याज अपने आप देना होता है। भरोसा करने से पहले IRDAI साइट पर ताज़ा समय सीमा जांच लें।",
+"sources": [
+"ppi2"
+]
+},
+{
+"id": "death-claim-timeline:mr",
+"fact": "death-claim-timeline",
+"lang": "mr",
+"title": "जीवन विमा मृत्यू दाव्याच्या वेळेच्या मर्यादा",
+"text": "2024 च्या मास्टर सर्क्युलरनुसार मृत्यू दाव्याचा निपटारा सूचनेच्या तारखेपासून 15 दिवसांत करावा लागतो, आणि चौकशी आवश्यक असेल तर 45 दिवसांत. सरेंडर आणि आंशिक रक्कम काढणे विनंतीनंतर 7 दिवसांत देय आहे. उशीर झाल्यास विमा कंपनीने सूचनेच्या तारखेपासून बँक दर अधिक 2 टक्के व्याज स्वतःहून द्यावे लागते. भरवसा ठेवण्यापूर्वी IRDAI संकेतस्थळावर ताज्या कालमर्यादा तपासा.",
+"sources": [
+"ppi2"
+]
+},
+{
+"id": "surrender-ulip:en",
+"fact": "surrender-ulip",
+"lang": "en",
+"title": "Surrender value and ULIP lock-in",
+"text": "Surrendering a life policy ends it and carries a penalty, so keeping the policy in force is usually better. Non-linked savings policies acquire a surrender value; in the first year the higher of guaranteed or special surrender value is payable after one full year's premium. A unit-linked policy (ULIP) pays the fund value less surrender charges and has a five year lock-in.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "surrender-ulip:hi",
+"fact": "surrender-ulip",
+"lang": "hi",
+"title": "सरेंडर वैल्यू और ULIP लॉक-इन",
+"text": "जीवन बीमा पॉलिसी सरेंडर करने से वह खत्म हो जाती है और पेनल्टी लगती है, इसलिए पॉलिसी चालू रखना आमतौर पर बेहतर है। नॉन-लिंक्ड बचत पॉलिसियों को सरेंडर वैल्यू मिलती है; पहले साल में एक पूरे साल का प्रीमियम भरने पर गारंटीड या स्पेशल सरेंडर वैल्यू में से जो ज्यादा हो वह मिलती है। यूनिट-लिंक्ड पॉलिसी (ULIP) में सरेंडर चार्ज काटकर फंड वैल्यू मिलती है और पांच साल का लॉक-इन होता है।",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "surrender-ulip:mr",
+"fact": "surrender-ulip",
+"lang": "mr",
+"title": "सरेंडर व्हॅल्यू आणि ULIP लॉक-इन",
+"text": "जीवन विमा पॉलिसी सरेंडर केल्यास ती संपते आणि दंड लागतो, म्हणून पॉलिसी चालू ठेवणे सहसा चांगले. नॉन-लिंक्ड बचत पॉलिसींना सरेंडर व्हॅल्यू मिळते; पहिल्या वर्षात एका पूर्ण वर्षाचा हप्ता भरल्यावर गॅरंटीड किंवा स्पेशल सरेंडर व्हॅल्यूपैकी जास्त असलेली मिळते. युनिट-लिंक्ड पॉलिसीमध्ये (ULIP) सरेंडर शुल्क वजा करून फंड व्हॅल्यू मिळते आणि पाच वर्षांचा लॉक-इन असतो.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "service-requests:en",
+"fact": "service-requests",
+"lang": "en",
+"title": "Changing address, contact details or nominee",
+"text": "Requests to change your address, contact details or nominee must be acknowledged immediately and carried out within 7 days. If the insurer does not act you can register a grievance.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "service-requests:hi",
+"fact": "service-requests",
+"lang": "hi",
+"title": "पता, संपर्क या नॉमिनी बदलना",
+"text": "पता, संपर्क विवरण या नॉमिनी बदलने के अनुरोध की तुरंत पावती देनी होती है और 7 दिन के भीतर बदलाव करना होता है। कंपनी कार्रवाई न करे तो आप शिकायत दर्ज कर सकते हैं।",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "service-requests:mr",
+"fact": "service-requests",
+"lang": "mr",
+"title": "पत्ता, संपर्क तपशील किंवा नॉमिनी बदलणे",
+"text": "पत्ता, संपर्क तपशील किंवा नॉमिनी बदलण्याच्या विनंतीची तात्काळ पोच द्यावी लागते आणि 7 दिवसांत बदल करावा लागतो. कंपनीने कार्यवाही केली नाही तर तुम्ही तक्रार नोंदवू शकता.",
+"sources": [
+"ppi",
+"ppi2"
+]
+},
+{
+"id": "section-45:en",
+"fact": "section-45",
+"lang": "en",
+"title": "Section 45: contestability of life policies",
+"text": "Under Section 45 of the Insurance Act 1938, as amended in 2015, a life policy cannot be called in question on any ground after three years from the date of issue, commencement of risk, revival or rider, whichever is latest. Within three years the insurer can call it in question for fraud or misstatement, but it must give the policyholder or nominee a written notice with the reasons.",
+"sources": [
+"sec45",
+"sec45i",
+"lic"
+]
+},
+{
+"id": "section-45:hi",
+"fact": "section-45",
+"lang": "hi",
+"title": "धारा 45: जीवन बीमा पॉलिसी पर सवाल उठाने की सीमा",
+"text": "बीमा अधिनियम 1938 की धारा 45 (2015 के संशोधन के बाद) के अनुसार जीवन बीमा पॉलिसी पर जारी होने, जोखिम शुरू होने, पुनर्जीवन या राइडर में से सबसे बाद की तारीख से तीन साल बाद किसी भी आधार पर सवाल नहीं उठाया जा सकता। तीन साल के भीतर बीमा कंपनी धोखाधड़ी या गलत जानकारी के आधार पर सवाल उठा सकती है, पर उसे पॉलिसीधारक या नॉमिनी को कारण बताते हुए लिखित नोटिस देना होता है। धोखाधड़ी साबित करने की जिम्मेदारी बीमा कंपनी की है।",
+"sources": [
+"sec45",
+"sec45i",
+"lic"
+]
+},
+{
+"id": "section-45:mr",
+"fact": "section-45",
+"lang": "mr",
+"title": "कलम 45: जीवन विमा पॉलिसीवर प्रश्न उपस्थित करण्याची मर्यादा",
+"text": "विमा कायदा 1938 च्या कलम 45 नुसार (2015 च्या दुरुस्तीनंतर) जीवन विमा पॉलिसीवर जारी केल्याच्या, जोखीम सुरू झाल्याच्या, पुनरुज्जीवनाच्या किंवा रायडरच्या तारखांपैकी सर्वात उशिराच्या तारखेपासून तीन वर्षांनंतर कोणत्याही कारणावरून प्रश्न उपस्थित करता येत नाही. तीन वर्षांत विमा कंपनी फसवणूक किंवा चुकीच्या माहितीच्या कारणावरून प्रश्न उपस्थित करू शकते, पण तिला पॉलिसीधारक किंवा नॉमिनीला कारणांसह लेखी नोटीस द्यावी लागते. फसवणूक सिद्ध करण्याची जबाबदारी विमा कंपनीची आहे.",
+"sources": [
+"sec45",
+"sec45i",
+"lic"
+]
+},
+{
+"id": "complaint-path:en",
+"fact": "complaint-path",
+"lang": "en",
+"title": "How to complain about an insurer",
+"text": "First complain in writing to the insurer's grievance redressal officer, by branch, e-mail, website or phone. You can also register the complaint online on IRDAI's Bima Bharosa portal and track it there. If the reply is rejection, no reply or unsatisfactory, escalate to the Insurance Ombudsman of your jurisdiction.",
+"sources": [
+"ppi",
+"griev",
+"ppi2"
+]
+},
+{
+"id": "complaint-path:hi",
+"fact": "complaint-path",
+"lang": "hi",
+"title": "बीमा कंपनी की शिकायत कैसे करें",
+"text": "सबसे पहले बीमा कंपनी के शिकायत निवारण अधिकारी को लिखित शिकायत दें, शाखा, ई-मेल, वेबसाइट या फोन से। आप IRDAI के बीमा भरोसा पोर्टल पर भी ऑनलाइन शिकायत दर्ज करके वहीं ट्रैक कर सकते हैं। जवाब अस्वीकृति, बिना जवाब या असंतोषजनक हो तो अपने क्षेत्र के बीमा लोकपाल के पास जाएं।",
+"sources": [
+"ppi",
+"griev",
+"ppi2"
+]
+},
+{
+"id": "complaint-path:mr",
+"fact": "complaint-path",
+"lang": "mr",
+"title": "विमा कंपनीविरुद्ध तक्रार कशी करावी",
+"text": "आधी विमा कंपनीच्या तक्रार निवारण अधिकाऱ्याकडे लेखी तक्रार करा, शाखा, ई-मेल, संकेतस्थळ किंवा फोनद्वारे. तुम्ही IRDAI च्या बिमा भरोसा पोर्टलवरही ऑनलाइन तक्रार नोंदवून तिथेच मागोवा घेऊ शकता. उत्तर नकार, उत्तर नाही किंवा असमाधानकारक असेल तर तुमच्या क्षेत्रातील विमा लोकपालाकडे जा.",
+"sources": [
+"ppi",
+"griev",
+"ppi2"
+]
+},
+{
+"id": "ombudsman-eligibility:en",
+"fact": "ombudsman-eligibility",
+"lang": "en",
+"title": "Approaching the Insurance Ombudsman",
+"text": "You must first make a written representation to the insurer. You can go to the Ombudsman if the insurer rejects it, does not reply within one month, or you are not satisfied. The complaint must be filed within one year of that. You cannot approach the Ombudsman for a matter already before a court, consumer forum or arbitrator. A lawyer is not needed and the service is free.",
+"sources": [
+"ombf",
+"ombr"
+]
+},
+{
+"id": "ombudsman-eligibility:hi",
+"fact": "ombudsman-eligibility",
+"lang": "hi",
+"title": "बीमा लोकपाल के पास जाना",
+"text": "पहले बीमा कंपनी को लिखित शिकायत देना जरूरी है। कंपनी उसे अस्वीकार करे, एक महीने में जवाब न दे या आप संतुष्ट न हों तो लोकपाल के पास जा सकते हैं। शिकायत उसके बाद एक साल के भीतर दर्ज करनी होती है। जो मामला पहले से अदालत, उपभोक्ता मंच या मध्यस्थ के सामने हो उसके लिए लोकपाल के पास नहीं जा सकते। वकील की जरूरत नहीं है और सेवा निःशुल्क है।",
+"sources": [
+"ombf",
+"ombr"
+]
+},
+{
+"id": "ombudsman-eligibility:mr",
+"fact": "ombudsman-eligibility",
+"lang": "mr",
+"title": "विमा लोकपालाकडे जाणे",
+"text": "आधी विमा कंपनीला लेखी तक्रार देणे आवश्यक आहे. कंपनीने ती फेटाळली, एका महिन्यात उत्तर दिले नाही किंवा तुम्ही समाधानी नसाल तर लोकपालाकडे जाता येते. तक्रार त्यानंतर एका वर्षाच्या आत दाखल करावी लागते. जो विषय आधीच न्यायालय, ग्राहक मंच किंवा लवादासमोर आहे त्यासाठी लोकपालाकडे जाता येत नाही. वकिलाची गरज नाही आणि सेवा मोफत आहे.",
+"sources": [
+"ombf",
+"ombr"
+]
+},
+{
+"id": "ombudsman-limit:en",
+"fact": "ombudsman-limit",
+"lang": "en",
+"title": "Ombudsman award limit",
+"text": "The 2017 IRDAI FAQ on the Ombudsman Rules says the Ombudsman can award compensation up to Rs 30 lakh including expenses. The 2024 master circular summary mentions escalation to the Ombudsman for claims up to Rs 50 lakh. The limit has been revised over time, so check the current figure with the Council for Insurance Ombudsmen before filing.",
+"sources": [
+"ombf",
+"ppi2"
+]
+},
+{
+"id": "ombudsman-limit:hi",
+"fact": "ombudsman-limit",
+"lang": "hi",
+"title": "लोकपाल के अवार्ड की सीमा",
+"text": "IRDAI के 2017 के FAQ के अनुसार लोकपाल खर्च सहित अधिकतम 30 लाख रुपये तक मुआवजा दे सकता है। 2024 के मास्टर सर्कुलर के सारांश में 50 लाख रुपये तक के दावों के लिए लोकपाल के पास जाने का उल्लेख है। यह सीमा समय के साथ बदली है, इसलिए शिकायत से पहले बीमा लोकपाल परिषद से मौजूदा आंकड़ा जांच लें।",
+"sources": [
+"ombf",
+"ppi2"
+]
+},
+{
+"id": "ombudsman-limit:mr",
+"fact": "ombudsman-limit",
+"lang": "mr",
+"title": "लोकपालाच्या निवाड्याची मर्यादा",
+"text": "IRDAI च्या 2017 च्या FAQ नुसार लोकपाल खर्चासह कमाल 30 लाख रुपयांपर्यंत भरपाई देऊ शकतो. 2024 च्या मास्टर सर्क्युलरच्या सारांशात 50 लाख रुपयांपर्यंतच्या दाव्यांसाठी लोकपालाकडे जाण्याचा उल्लेख आहे. ही मर्यादा कालांतराने बदलली आहे, म्हणून तक्रारीपूर्वी विमा लोकपाल परिषदेकडून सध्याची रक्कम तपासा.",
+"sources": [
+"ombf",
+"ppi2"
+]
+},
+{
+"id": "ombudsman-award:en",
+"fact": "ombudsman-award",
+"lang": "en",
+"title": "Compliance with an Ombudsman award",
+"text": "The insurer must comply with the Ombudsman's award within 30 days of receiving it. If it does not, it must pay the complainant Rs 5000 per day of delay, on top of penal interest under the Insurance Ombudsman Rules 2017.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "ombudsman-award:hi",
+"fact": "ombudsman-award",
+"lang": "hi",
+"title": "लोकपाल अवार्ड का पालन",
+"text": "बीमा कंपनी को अवार्ड मिलने के 30 दिन के भीतर उसका पालन करना होता है। न करने पर शिकायतकर्ता को प्रति दिन 5000 रुपये देने होते हैं, जो बीमा लोकपाल नियम 2017 के तहत दंडात्मक ब्याज के अतिरिक्त है।",
+"sources": [
+"hl"
+]
+},
+{
+"id": "ombudsman-award:mr",
+"fact": "ombudsman-award",
+"lang": "mr",
+"title": "लोकपालाच्या निवाड्याचे पालन",
+"text": "विमा कंपनीने निवाडा मिळाल्यापासून 30 दिवसांत त्याचे पालन केले पाहिजे. न केल्यास तक्रारदाराला प्रतिदिन 5000 रुपये द्यावे लागतात, जे विमा लोकपाल नियम 2017 अंतर्गत दंडात्मक व्याजाव्यतिरिक्त आहे.",
+"sources": [
+"hl"
+]
+},
+{
+"id": "utmost-good-faith:en",
+"fact": "utmost-good-faith",
+"lang": "en",
+"title": "Utmost good faith (uberrimae fidei)",
+"text": "Insurance is a contract of utmost good faith. The proposer must disclose every material fact, meaning anything that would influence the insurer's decision to accept the risk or set the premium, such as age, health, habits, occupation or past claims. Non-disclosure or misstatement can make the contract voidable.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "utmost-good-faith:hi",
+"fact": "utmost-good-faith",
+"lang": "hi",
+"title": "परम सद्भाव (utmost good faith)",
+"text": "बीमा परम सद्भाव का अनुबंध है। प्रस्तावक को हर महत्वपूर्ण तथ्य बताना जरूरी है, यानी वह सब जो बीमा कंपनी के जोखिम स्वीकारने या प्रीमियम तय करने के निर्णय को प्रभावित करे, जैसे उम्र, स्वास्थ्य, आदतें, पेशा या पिछले क्लेम। जानकारी छिपाने या गलत बताने पर अनुबंध रद्द किया जा सकता है।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "utmost-good-faith:mr",
+"fact": "utmost-good-faith",
+"lang": "mr",
+"title": "परम सद्भाव (utmost good faith)",
+"text": "विमा हा परम सद्भावाचा करार आहे. प्रस्तावकाने प्रत्येक महत्त्वाची माहिती उघड करणे आवश्यक आहे, म्हणजे जी माहिती विमा कंपनीच्या जोखीम स्वीकारण्याच्या किंवा हप्ता ठरवण्याच्या निर्णयावर परिणाम करते, उदा. वय, आरोग्य, सवयी, व्यवसाय किंवा पूर्वीचे क्लेम. माहिती लपवल्यास किंवा चुकीची दिल्यास करार रद्द करता येऊ शकतो.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "insurable-interest:en",
+"fact": "insurable-interest",
+"lang": "en",
+"title": "Insurable interest",
+"text": "Insurable interest means you stand to lose financially if the insured person or property is harmed. Without it the contract is a wager and not valid. In life insurance it must exist when the policy is taken. In property and other general insurance it must exist at the time of loss.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "insurable-interest:hi",
+"fact": "insurable-interest",
+"lang": "hi",
+"title": "बीमा योग्य हित (insurable interest)",
+"text": "बीमा योग्य हित का मतलब है कि बीमित व्यक्ति या संपत्ति को नुकसान होने पर आपको आर्थिक हानि होगी। इसके बिना अनुबंध सट्टा है और मान्य नहीं। जीवन बीमा में यह पॉलिसी लेते समय होना चाहिए। संपत्ति और अन्य सामान्य बीमा में यह नुकसान के समय होना चाहिए।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "insurable-interest:mr",
+"fact": "insurable-interest",
+"lang": "mr",
+"title": "विमायोग्य हितसंबंध (insurable interest)",
+"text": "विमायोग्य हितसंबंध म्हणजे विमा उतरवलेल्या व्यक्तीला किंवा मालमत्तेला हानी झाल्यास तुम्हाला आर्थिक नुकसान होते. त्याशिवाय करार हा जुगार ठरतो आणि वैध नसतो. जीवन विम्यात तो पॉलिसी घेताना असावा लागतो. मालमत्ता आणि इतर सर्वसाधारण विम्यात तो नुकसानीच्या वेळी असावा लागतो.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "indemnity:en",
+"fact": "indemnity",
+"lang": "en",
+"title": "Principle of indemnity",
+"text": "General insurance such as fire, motor and mediclaim is a contract of indemnity: it puts you back in the financial position you were in before the loss and does not let you profit from it. The payout is limited to the actual loss and the sum insured. Life insurance is not a contract of indemnity because the value of a life cannot be measured in money.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "indemnity:hi",
+"fact": "indemnity",
+"lang": "hi",
+"title": "क्षतिपूर्ति का सिद्धांत (indemnity)",
+"text": "आग, मोटर और मेडिक्लेम जैसा सामान्य बीमा क्षतिपूर्ति का अनुबंध है: यह आपको नुकसान से पहले की आर्थिक स्थिति में लौटाता है, उससे मुनाफा कमाने नहीं देता। भुगतान वास्तविक नुकसान और बीमित राशि तक सीमित रहता है। जीवन बीमा क्षतिपूर्ति का अनुबंध नहीं है क्योंकि जीवन का मूल्य पैसों में नहीं मापा जा सकता।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "indemnity:mr",
+"fact": "indemnity",
+"lang": "mr",
+"title": "नुकसानभरपाईचे तत्त्व (indemnity)",
+"text": "आग, मोटर आणि मेडिक्लेम यांसारखा सर्वसाधारण विमा हा नुकसानभरपाईचा करार आहे: तो तुम्हाला नुकसानापूर्वीच्या आर्थिक स्थितीत आणतो, त्यातून नफा कमावू देत नाही. देय रक्कम प्रत्यक्ष नुकसान आणि विमा रक्कम यापुरती मर्यादित असते. जीवन विमा हा नुकसानभरपाईचा करार नाही कारण जीवनाचे मूल्य पैशात मोजता येत नाही.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "subrogation-contribution:en",
+"fact": "subrogation-contribution",
+"lang": "en",
+"title": "Subrogation and contribution",
+"text": "Subrogation: after paying a claim, the insurer steps into your shoes and can recover the loss from the third party who caused it. Contribution: if the same risk is covered by two or more policies, the insurers share the loss rateably, so you cannot recover more than the actual loss in total. Both follow from the principle of indemnity.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "subrogation-contribution:hi",
+"fact": "subrogation-contribution",
+"lang": "hi",
+"title": "सब्रोगेशन और कंट्रीब्यूशन",
+"text": "सब्रोगेशन: क्लेम चुकाने के बाद बीमा कंपनी आपकी जगह ले लेती है और नुकसान के जिम्मेदार तीसरे पक्ष से वसूली कर सकती है। कंट्रीब्यूशन: एक ही जोखिम दो या ज्यादा पॉलिसियों में कवर हो तो बीमा कंपनियां नुकसान आनुपातिक रूप से बांटती हैं, इसलिए कुल मिलाकर आप वास्तविक नुकसान से ज्यादा नहीं पा सकते। दोनों क्षतिपूर्ति के सिद्धांत से निकलते हैं।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "subrogation-contribution:mr",
+"fact": "subrogation-contribution",
+"lang": "mr",
+"title": "सबरोगेशन आणि कंट्रिब्युशन",
+"text": "सबरोगेशन: क्लेम दिल्यानंतर विमा कंपनी तुमची जागा घेते आणि नुकसानीला जबाबदार तिसऱ्या पक्षाकडून वसुली करू शकते. कंट्रिब्युशन: एकच जोखीम दोन किंवा अधिक पॉलिसींमध्ये कव्हर असेल तर विमा कंपन्या नुकसान प्रमाणात वाटून घेतात, त्यामुळे एकूण तुम्ही प्रत्यक्ष नुकसानीपेक्षा जास्त मिळवू शकत नाही. दोन्ही नुकसानभरपाईच्या तत्त्वातून येतात.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "proximate-cause:en",
+"fact": "proximate-cause",
+"lang": "en",
+"title": "Proximate cause",
+"text": "The proximate cause is the dominant, effective cause that sets the chain of events moving, not necessarily the last one in time. A loss is payable if its proximate cause is an insured peril and not an excluded one. For example, if a fire spreads because of a covered event, the fire policy responds, but if the proximate cause is an excluded war risk it does not.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "proximate-cause:hi",
+"fact": "proximate-cause",
+"lang": "hi",
+"title": "निकटतम कारण (proximate cause)",
+"text": "निकटतम कारण वह प्रमुख और प्रभावी कारण है जो घटनाओं की श्रृंखला को चलाता है, जरूरी नहीं कि समय में आखिरी हो। नुकसान तब देय है जब उसका निकटतम कारण बीमित जोखिम हो, बहिष्कृत जोखिम नहीं। जैसे कवर की गई घटना से आग फैले तो फायर पॉलिसी लागू होती है, पर निकटतम कारण बहिष्कृत युद्ध जोखिम हो तो नहीं।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "proximate-cause:mr",
+"fact": "proximate-cause",
+"lang": "mr",
+"title": "निकटतम कारण (proximate cause)",
+"text": "निकटतम कारण म्हणजे घटनांची साखळी सुरू करणारे प्रमुख आणि प्रभावी कारण, ते वेळेत शेवटचेच असेल असे नाही. नुकसानीचे निकटतम कारण विमा उतरवलेला धोका असेल, वगळलेला नसेल, तर ते देय असते. उदा. कव्हर केलेल्या घटनेमुळे आग पसरली तर फायर पॉलिसी लागू होते, पण निकटतम कारण वगळलेला युद्धाचा धोका असेल तर नाही.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "nomination-assignment:en",
+"fact": "nomination-assignment",
+"lang": "en",
+"title": "Nomination and assignment",
+"text": "Nomination under Section 39 of the Insurance Act lets the policyholder name a person to receive the policy money after death. Assignment under Section 38 transfers the rights in the policy itself to another person, for example to a bank as security for a loan. An assignment overrides an earlier nomination. Keep nominee details updated; changes must be actioned within 7 days of a request.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "nomination-assignment:hi",
+"fact": "nomination-assignment",
+"lang": "hi",
+"title": "नॉमिनेशन और असाइनमेंट",
+"text": "बीमा अधिनियम की धारा 39 के तहत नॉमिनेशन में पॉलिसीधारक मृत्यु के बाद पॉलिसी की राशि पाने वाले व्यक्ति का नाम तय करता है। धारा 38 के तहत असाइनमेंट में पॉलिसी के अधिकार ही किसी और को सौंप दिए जाते हैं, जैसे लोन की सुरक्षा के लिए बैंक को। असाइनमेंट पहले के नॉमिनेशन पर भारी पड़ता है। नॉमिनी का विवरण अपडेट रखें; अनुरोध पर बदलाव 7 दिन में होना चाहिए।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "nomination-assignment:mr",
+"fact": "nomination-assignment",
+"lang": "mr",
+"title": "नॉमिनेशन आणि असाइनमेंट",
+"text": "विमा कायद्याच्या कलम 39 अंतर्गत नॉमिनेशनमध्ये पॉलिसीधारक मृत्यूनंतर पॉलिसीची रक्कम मिळणाऱ्या व्यक्तीचे नाव ठरवतो. कलम 38 अंतर्गत असाइनमेंटमध्ये पॉलिसीतील हक्कच दुसऱ्याला दिले जातात, उदा. कर्जाच्या तारणासाठी बँकेला. असाइनमेंट आधीच्या नॉमिनेशनवर वरचढ ठरते. नॉमिनीचा तपशील अद्ययावत ठेवा; विनंतीनंतर बदल 7 दिवसांत झाला पाहिजे.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "premium-in-advance:en",
+"fact": "premium-in-advance",
+"lang": "en",
+"title": "Section 64VB: premium before cover",
+"text": "Under Section 64VB of the Insurance Act, in general insurance the insurer should not assume risk until the premium is received in advance, or a guaranteed payment is made, with limited exceptions. In practice cover starts when the premium has been paid or deposited, so a cheque or payment that fails can mean no cover.",
+"sources": [
+"iii"
+]
+},
+{
+"id": "premium-in-advance:hi",
+"fact": "premium-in-advance",
+"lang": "hi",
+"title": "धारा 64VB: कवर से पहले प्रीमियम",
+"text": "बीमा अधिनियम की धारा 64VB के अनुसार सामान्य बीमा में प्रीमियम अग्रिम मिलने या भुगतान की गारंटी होने तक बीमा कंपनी जोखिम नहीं लेती, कुछ सीमित अपवादों को छोड़कर। व्यवहार में कवर तब शुरू होता है जब प्रीमियम चुकाया या जमा हो चुका हो, इसलिए चेक या भुगतान विफल होने पर कवर नहीं मिल सकता।",
+"sources": [
+"iii"
+]
+},
+{
+"id": "premium-in-advance:mr",
+"fact": "premium-in-advance",
+"lang": "mr",
+"title": "कलम 64VB: कव्हरपूर्वी हप्ता",
+"text": "विमा कायद्याच्या कलम 64VB नुसार सर्वसाधारण विम्यात हप्ता आगाऊ मिळेपर्यंत किंवा देयकाची हमी मिळेपर्यंत विमा कंपनी जोखीम स्वीकारत नाही, काही मर्यादित अपवाद वगळता. प्रत्यक्षात हप्ता भरल्यावर किंवा जमा झाल्यावर कव्हर सुरू होते, त्यामुळे चेक किंवा पेमेंट अयशस्वी झाल्यास कव्हर मिळू शकत नाही.",
+"sources": [
+"iii"
+]
+},
+{
+"id": "motor-insurance:en",
+"fact": "motor-insurance",
+"lang": "en",
+"title": "Motor insurance basics",
+"text": "Third-party liability cover is compulsory for every vehicle on the road under the Motor Vehicles Act 1988. Own damage cover is optional and is based on the Insured Declared Value (IDV), the vehicle's market value after depreciation. The No Claim Bonus is a discount on own damage premium, from 20 percent after one claim-free year up to 50 percent after five, and it belongs to the owner, not the vehicle.",
+"sources": [
+"iii"
+]
+},
+{
+"id": "motor-insurance:hi",
+"fact": "motor-insurance",
+"lang": "hi",
+"title": "मोटर बीमा की बुनियादी बातें",
+"text": "मोटर वाहन अधिनियम 1988 के तहत सड़क पर चलने वाले हर वाहन के लिए थर्ड-पार्टी देयता कवर अनिवार्य है। ओन डैमेज कवर वैकल्पिक है और घोषित बीमा मूल्य (IDV), यानी घिसावट के बाद वाहन के बाजार मूल्य, पर आधारित है। नो क्लेम बोनस ओन डैमेज प्रीमियम पर छूट है, एक क्लेम-रहित साल के बाद 20 प्रतिशत से पांच साल बाद 50 प्रतिशत तक, और यह वाहन का नहीं मालिक का होता है।",
+"sources": [
+"iii"
+]
+},
+{
+"id": "motor-insurance:mr",
+"fact": "motor-insurance",
+"lang": "mr",
+"title": "मोटर विम्याची मूलभूत माहिती",
+"text": "मोटर वाहन कायदा 1988 नुसार रस्त्यावरील प्रत्येक वाहनासाठी थर्ड-पार्टी दायित्व कव्हर अनिवार्य आहे. ओन डॅमेज कव्हर ऐच्छिक आहे आणि ते घोषित विमा मूल्य (IDV), म्हणजे घसाऱ्यानंतरचे वाहनाचे बाजारमूल्य, यावर आधारित असते. नो क्लेम बोनस म्हणजे ओन डॅमेज हप्त्यावरील सवलत, एक क्लेममुक्त वर्षानंतर 20 टक्क्यांपासून पाच वर्षांनंतर 50 टक्क्यांपर्यंत, आणि तो वाहनाचा नाही तर मालकाचा असतो.",
+"sources": [
+"iii"
+]
+},
+{
+"id": "health-terms:en",
+"fact": "health-terms",
+"lang": "en",
+"title": "Co-payment, deductible, sub-limit and sum insured",
+"text": "Sum insured is the maximum the insurer pays in a policy year. Co-payment means you pay a fixed percentage of every claim. A deductible is an amount you bear before the insurer pays. A sub-limit caps a particular cost, such as room rent per day, and can reduce the whole claim proportionately. Read these in the Customer Information Sheet that every insurer must give with the policy.",
+"sources": [
+"iii",
+"hl"
+]
+},
+{
+"id": "health-terms:hi",
+"fact": "health-terms",
+"lang": "hi",
+"title": "को-पेमेंट, डिडक्टिबल, सब-लिमिट और बीमित राशि",
+"text": "बीमित राशि पॉलिसी वर्ष में बीमा कंपनी द्वारा दी जाने वाली अधिकतम राशि है। को-पेमेंट में आप हर क्लेम का तय प्रतिशत खुद भरते हैं। डिडक्टिबल वह राशि है जो बीमा कंपनी के भुगतान से पहले आप वहन करते हैं। सब-लिमिट किसी खास खर्च, जैसे प्रतिदिन कमरे का किराया, की सीमा तय करती है और पूरे क्लेम को आनुपातिक रूप से घटा सकती है। ये सब कस्टमर इन्फॉर्मेशन शीट में पढ़ें, जो हर बीमा कंपनी को पॉलिसी के साथ देनी होती है।",
+"sources": [
+"iii",
+"hl"
+]
+},
+{
+"id": "health-terms:mr",
+"fact": "health-terms",
+"lang": "mr",
+"title": "को-पेमेंट, डिडक्टिबल, सब-लिमिट आणि विमा रक्कम",
+"text": "विमा रक्कम म्हणजे पॉलिसी वर्षात विमा कंपनी देत असलेली कमाल रक्कम. को-पेमेंटमध्ये तुम्ही प्रत्येक क्लेमची ठरावीक टक्केवारी स्वतः भरता. डिडक्टिबल म्हणजे विमा कंपनी देण्यापूर्वी तुम्ही सोसायची रक्कम. सब-लिमिट एखाद्या खर्चावर, उदा. दररोजचे खोली भाडे, मर्यादा घालते आणि संपूर्ण क्लेम प्रमाणात कमी करू शकते. हे सर्व कस्टमर इन्फॉर्मेशन शीटमध्ये वाचा, जी प्रत्येक विमा कंपनीने पॉलिसीसोबत द्यावी लागते.",
+"sources": [
+"iii",
+"hl"
+]
+},
+{
+"id": "life-products:en",
+"fact": "life-products",
+"lang": "en",
+"title": "Types of life insurance plans",
+"text": "Term insurance is pure protection: it pays only if the life assured dies during the term and has no maturity benefit. Endowment pays on death or on survival to maturity. Whole life covers up to a very old age. Money-back pays part of the sum assured at intervals. A ULIP combines insurance with market-linked investment. An annuity pays regular income, for example after retirement.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "life-products:hi",
+"fact": "life-products",
+"lang": "hi",
+"title": "जीवन बीमा योजनाओं के प्रकार",
+"text": "टर्म इंश्योरेंस शुद्ध सुरक्षा है: यह तभी भुगतान करता है जब बीमित व्यक्ति की अवधि के दौरान मृत्यु हो और इसमें मैच्योरिटी लाभ नहीं होता। एंडोमेंट मृत्यु पर या मैच्योरिटी तक जीवित रहने पर भुगतान करता है। होल लाइफ बहुत अधिक उम्र तक कवर देता है। मनी-बैक में अंतराल पर बीमित राशि का हिस्सा मिलता है। ULIP बीमा को बाजार से जुड़े निवेश के साथ जोड़ता है। एन्युटी नियमित आय देती है, जैसे रिटायरमेंट के बाद।",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "life-products:mr",
+"fact": "life-products",
+"lang": "mr",
+"title": "जीवन विमा योजनांचे प्रकार",
+"text": "टर्म इन्शुरन्स म्हणजे शुद्ध संरक्षण: विमाधारकाचा मुदतीत मृत्यू झाला तरच रक्कम मिळते आणि मॅच्युरिटी लाभ नसतो. एंडोमेंट मृत्यूवर किंवा मॅच्युरिटीपर्यंत जगल्यास रक्कम देते. होल लाइफ खूप मोठ्या वयापर्यंत कव्हर देते. मनी-बॅकमध्ये ठरावीक अंतराने विमा रकमेचा भाग मिळतो. ULIP विमा आणि बाजाराशी निगडित गुंतवणूक एकत्र करते. अॅन्युइटी नियमित उत्पन्न देते, उदा. निवृत्तीनंतर.",
+"sources": [
+"iii",
+"iiil"
+]
+},
+{
+"id": "ic38-exam:en",
+"fact": "ic38-exam",
+"lang": "en",
+"title": "IC-38 agent licensing exam and study material",
+"text": "IC-38 is the pre-recruitment examination for individual insurance agents, conducted by the Insurance Institute of India. The syllabus has a common section that every candidate studies followed by one track: life, general or health. The Institute publishes the IC-38 course material as free downloads in English, Hindi and Marathi on its website. Rebating, meaning giving part of your commission or premium back to the customer, is prohibited by Section 41 of the Insurance Act.",
+"sources": [
+"iii",
+"iiia",
+"iiil"
+]
+},
+{
+"id": "ic38-exam:hi",
+"fact": "ic38-exam",
+"lang": "hi",
+"title": "IC-38 एजेंट लाइसेंस परीक्षा और अध्ययन सामग्री",
+"text": "IC-38 व्यक्तिगत बीमा एजेंटों के लिए भर्ती-पूर्व परीक्षा है, जो इंश्योरेंस इंस्टीट्यूट ऑफ इंडिया आयोजित करता है। पाठ्यक्रम में एक सामान्य खंड होता है जो सभी उम्मीदवार पढ़ते हैं, फिर एक ट्रैक: जीवन, सामान्य या स्वास्थ्य। संस्थान अपनी वेबसाइट पर IC-38 अध्ययन सामग्री अंग्रेजी, हिंदी और मराठी में निःशुल्क डाउनलोड के लिए रखता है। रिबेट, यानी कमीशन या प्रीमियम का हिस्सा ग्राहक को लौटाना, बीमा अधिनियम की धारा 41 में प्रतिबंधित है।",
+"sources": [
+"iii",
+"iiia",
+"iiil"
+]
+},
+{
+"id": "ic38-exam:mr",
+"fact": "ic38-exam",
+"lang": "mr",
+"title": "IC-38 एजंट परवाना परीक्षा आणि अभ्यास साहित्य",
+"text": "IC-38 ही वैयक्तिक विमा एजंटांसाठीची भरतीपूर्व परीक्षा आहे, जी इन्शुरन्स इन्स्टिट्यूट ऑफ इंडिया घेते. अभ्यासक्रमात सर्व उमेदवार शिकणारा एक सामायिक भाग असतो, त्यानंतर एक ट्रॅक: जीवन, सर्वसाधारण किंवा आरोग्य. संस्था IC-38 अभ्यास साहित्य इंग्रजी, हिंदी आणि मराठीत मोफत डाउनलोडसाठी संकेतस्थळावर ठेवते. रिबेट, म्हणजे कमिशन किंवा हप्त्याचा भाग ग्राहकाला परत देणे, विमा कायद्याच्या कलम 41 अन्वये प्रतिबंधित आहे.",
+"sources": [
+"iii",
+"iiia",
+"iiil"
+]
+}
+]
+}

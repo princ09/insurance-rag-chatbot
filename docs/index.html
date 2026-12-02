@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bima Saathi: Insurance study assistant (English, हिंदी, मराठी)</title><link rel="stylesheet" href="theme.css">
+<style>
+#chat{display:flex;flex-direction:column;gap:12px;min-height:320px;max-height:62vh;overflow:auto;padding-right:4px}
+.msg{max-width:92%;padding:10px 13px;border-radius:12px;border:1px solid var(--line)}
+.u{align-self:flex-end;background:#16335f;border-color:#244a85}.b{align-self:flex-start;background:#0e1420}
+.b h3{margin:0 0 4px;font-size:15px}.b p{margin:4px 0}.cite{color:var(--acc);font-size:12px;vertical-align:super}
+.rel{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}.src{font-size:12.5px;color:var(--mut)}.src li{margin:2px 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:12.5px;padding:4px 9px;border-radius:99px;border:1px solid var(--line);background:#0e1420;cursor:pointer;color:var(--tx)}
+#q{flex:1;min-width:200px}form{display:flex;gap:8px}.warn{color:#e3b341;font-size:12.5px}
+</style></head><body>
+<header><h1>Bima Saathi</h1><span class="sub">Insurance study assistant · IRDAI &amp; IC-38 topics · answers in English, हिंदी or मराठी with citations</span></header>
+<main style="max-width:900px">
+ <div class="panel"><div id="chat" aria-live="polite"></div>
+  <div class="chips" id="samples" style="margin:10px 0"></div>
+  <form id="f"><input id="q" placeholder="Ask in English, हिंदी, मराठी or Hinglish…" autocomplete="off"><button>Ask</button></form>
+  <div class="row" style="margin-top:10px"><span class="badge" id="mode">keyword search</span>
+   <button type="button" class="sec" id="sem">Turn on semantic search (downloads ~120 MB model once)</button><span id="semstat" class="mut"></span></div></div>
+ <div class="panel"><h2>What this is, honestly</h2>
+  <p>This is a <b>retrieval assistant</b>, not a generative chatbot. It searches 30 study notes (each written in English, Hindi and Marathi) and shows the best matching note in your question's language, with links to the public source. It has no paid API and no LLM, so it cannot answer questions outside those notes, do calculations, or reason about your specific policy. When nothing matches it says so instead of guessing.</p>
+  <p class="warn">Hindi and Marathi notes are AI-written translations of the English notes. Verify against the official IRDAI and Insurance Institute of India material linked in every answer. Not legal or financial advice. Rules change: check current IRDAI circulars.</p>
+  <p class="mut">Open source: <a href="https://github.com/princ09/insurance-rag-chatbot">github.com/princ09/insurance-rag-chatbot</a></p></div>
+</main>
+<script type="module">
+import { Retriever, compose, detectLang } from './rag.js';
+const $ = (id) => document.getElementById(id), esc = (s) => String(s).replace(/[<>&"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]));
+const [kb, emb] = await Promise.all([fetch('kb.json').then(r => r.json()), fetch('embeddings.json').then(r => r.json())]);
+let R = new Retriever(kb, null), embedder = null;
+const samples = ['What is the free look period?', 'कैशलेस क्लेम के लिए कितना समय मिलता है?', 'मोरॅटोरियम कालावधी काय आहे?', 'death claim kitne din me milta hai', 'How do I complain to the Insurance Ombudsman?', 'What is subrogation?'];
+$('samples').innerHTML = samples.map(s => `<span class="chip">${esc(s)}</span>`).join('');
+$('samples').onclick = (e) => { if (e.target.classList.contains('chip')) { $('q').value = e.target.textContent; $('f').requestSubmit(); } };
+function add(cls, html) { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html; $('chat').appendChild(d); $('chat').scrollTop = 1e9; return d; }
+const sup = (a) => a.map(n => `<a class="cite" href="#src${n}">[${n}]</a>`).join('');
+function render(c) {
+  if (!c.answer) return `<p>${esc(c.ui.none)}</p><ul class="src">${c.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul>`;
+  const a = c.answer;
+  return `<h3>${esc(a.title)}</h3><p>${esc(a.text)} ${sup(a.sources)}</p>` +
+    (c.related.length ? `<div class="rel"><b>${esc(c.ui.related)}</b>${c.related.map(r => `<p><b>${esc(r.title)}:</b> ${esc(r.text)} ${sup(r.sources)}</p>`).join('')}</div>` : '') +
+    `<div class="rel"><b>${esc(c.ui.sources)}</b><ol class="src" style="margin:4px 0;padding-left:18px">${c.cites.map(s => `<li id="src${s.n}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ol></div><div class="src">${esc(c.ui.note)}</div>`;
+}
+add('b', '<p>Namaste! Ask me about insurance: free look, grace period, moratorium, cashless claims, ombudsman, Section 45, principles of insurance, IC-38 topics. नमस्ते! हिंदी या मराठी में भी पूछें।</p>');
+$('f').onsubmit = async (e) => {
+  e.preventDefault(); const q = $('q').value.trim(); if (!q) return; $('q').value = ''; add('u', esc(q));
+  let qvec = null;
+  if (embedder) { try { const o = await embedder('query: ' + q, { pooling: 'mean', normalize: true }); qvec = o.data; } catch (err) { console.warn(err); } }
+  const lang = detectLang(q), res = R.search(q, { lang, qvec }), c = compose(R, res);
+  add('b', render(c) + `<div class="src" style="margin-top:6px">detected: ${esc(lang)} · ${esc(res.mode)}${res.top[0] ? ' · match score ' + res.top[0].score.toFixed(2) : ''}</div>`);
+};
+$('sem').onclick = async () => {
+  $('sem').disabled = true; $('semstat').textContent = 'loading model…';
+  try {
+    const { pipeline, env } = await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
+    env.allowLocalModels = false;
+    embedder = await pipeline('feature-extraction', 'Xenova/multilingual-e5-small', { quantized: true, progress_callback: (p) => { if (p.status === 'progress') $('semstat').textContent = `${p.file?.split('/').pop()} ${Math.round(p.progress)}%`; } });
+    R = new Retriever(kb, emb); $('mode').textContent = 'hybrid: keyword + multilingual embeddings'; $('semstat').textContent = 'ready'; $('sem').style.display = 'none';
+  } catch (err) { $('semstat').textContent = 'could not load model (' + (err.message || err) + '). Keyword search still works.'; $('sem').disabled = false; }
+};
+window.__ready = true;
+</script></body></html>
