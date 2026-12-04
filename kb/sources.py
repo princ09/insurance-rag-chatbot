@@ -15,4 +15,6 @@ SOURCES = {
  'iiia':  {'title': 'Insurance Institute of India: IC-38 study material downloads (English, Hindi, Marathi)', 'url': src['iii_agents']['url']},
  'iiil':  {'title': 'Insurance Institute of India: IC-38 Insurance Agents - Life (course book)', 'url': src['iii_ic38_life']['url']},
  'lic':   {'title': 'LIC of India brochure quoting Section 45 as amended in 2015', 'url': src['lic_brochure']['url']},
+ 'ombc': {'title': 'Council for Insurance Ombudsmen: FAQs (complaints up to Rs 50 lakh, one year limit)', 'url': 'https://www.cioins.co.in/FAQs'},
+ 'ombam': {'title': 'Insurance Ombudsman (Amendment) Rules 2023, notified 9 Nov 2023 (Gazette copy on cioins.co.in)', 'url': 'https://www.cioins.co.in/notification/Insurance%20Ombudsman%28Amendment%29%20Rules,%202023.pdf'},
 }

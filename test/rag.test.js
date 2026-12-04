@@ -32,6 +32,13 @@ const cases = [
   ['विमा लोकपालाकडे तक्रार कशी करावी?', ['ombudsman-eligibility','complaint-path']],
   ['death claim kitne din me milta hai', 'death-claim-timeline'],
   ['cashless claim ka time limit kya hai', 'cashless-timelines'],
+  ['What is the maximum amount the Insurance Ombudsman can award?', ['ombudsman-limit','ombudsman-award']],
+  ['How many days to settle a non-cashless health claim?', 'health-claim-settlement'],
+  ['When is a surveyor needed for a motor claim?', 'general-claim-survey'],
+  ['What happens to unclaimed insurance money after 10 years?', 'unclaimed-amounts'],
+  ['How do I revive a lapsed life policy?', 'lapse-revival'],
+  ['How many days does the new insurer have to accept a port request?', 'portability'],
+  ['लोकपाल की सीमा कितने लाख है', ['ombudsman-limit','ombudsman-award']],
 ];
 for (const [q, f] of cases) test('retrieves ' + [].concat(f)[0] + ' for: ' + q, () => assert.ok([].concat(f).includes(top(q)), `${q} -> ${top(q)}`));
 test('answers in the question language', () => {

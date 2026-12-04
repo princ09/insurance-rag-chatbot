@@ -2,6 +2,10 @@
 import json, sys
 sys.path.insert(0, 'kb')
 from facts import FACTS
+from facts_v2 import UPDATES, NEW
+upd = {u[0]: u for u in UPDATES}
+FACTS = [upd.pop(f[0], f) for f in FACTS] + NEW
+assert not upd, upd
 from sources import SOURCES
 chunks = []
 for fid, srcs, langs in FACTS:
