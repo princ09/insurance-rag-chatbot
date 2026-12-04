@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IC-38 Study Notes &amp; Practice Questions (English, हिंदी, मराठी)</title><link rel="stylesheet" href="theme.css">
+<style>
+details.ch{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#0e1420;overflow:hidden}
+details.ch>summary{cursor:pointer;padding:12px 14px;font-weight:600;font-size:15px;list-style:none;display:flex;gap:10px;align-items:baseline}
+details.ch>summary::-webkit-details-marker{display:none}
+details.ch>summary .num{color:var(--acc);font-variant-numeric:tabular-nums;min-width:30px}
+details.ch>summary .cnt{margin-left:auto;color:var(--mut);font-size:12px;font-weight:400}
+.chbody{padding:0 16px 14px;border-top:1px solid var(--line)}
+.chbody h4{margin:14px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+.chbody p{margin:6px 0;line-height:1.55;font-size:14.5px}
+.chbody ul{margin:6px 0;padding-left:20px}.chbody li{margin:3px 0;line-height:1.5;font-size:14.5px}
+.q{border-top:1px dashed var(--line);padding:10px 0}
+.q p{margin:0 0 6px;font-weight:600;font-size:14.5px}
+.q label{display:block;margin:3px 0;font-size:14px;cursor:pointer;padding:3px 6px;border-radius:6px}
+.q label:hover{background:#101a2c}
+.q .why{display:none;margin-top:6px;font-size:13px;color:var(--mut)}
+.q.done .why{display:block}
+.q label.correct{background:#123a24;border:1px solid #2c7a4b}
+.q label.wrong{background:#3a1620;border:1px solid #a33}
+.sec{margin:26px 0 6px}
+.cov li{margin:5px 0;line-height:1.5}
+.srcs li{margin:3px 0;font-size:13.5px}
+.warn{color:#e3b341}
+</style></head><body>
+<header><h1>IC-38 Study Notes &amp; Practice Questions</h1>
+<span class="sub">Chapter-wise revision notes from public IC-38 course material · English with हिंदी &amp; मराठी key points · 27 chapters, 135 practice questions</span></header>
+<main style="max-width:900px">
+ <div class="panel">
+  <p><a href="index.html">&larr; Back to Bima Saathi Q&amp;A</a></p>
+  <h2>What this page is, honestly</h2>
+  <p>These are <b>original revision notes</b> written from the publicly available IC-38 Insurance Agents course material (Life, General and Health branches) hosted by the Insurance Institute of India and on the IRDAI agency portal. They are summaries for revision, <b>not</b> the official course book and not a dump of it. Practice questions are newly written, not from past papers. The full coverage report - what is covered, what is only partial, and what is missing - is at the bottom of this page.</p>
+  <p class="warn">Not legal or financial advice. Rules and figures change; verify against current IRDAI regulations before an exam or compliance decision.</p>
+ </div>
+ <div id="sections"></div>
+ <div class="panel sec" id="coverage"><h2>Coverage report</h2>
+  <h4 style="color:var(--mut);text-transform:uppercase;font-size:13px;letter-spacing:.4px">Covered</h4><ul class="cov" id="cov-c"></ul>
+  <h4 style="color:var(--mut);text-transform:uppercase;font-size:13px;letter-spacing:.4px">Partial / limits</h4><ul class="cov" id="cov-p"></ul>
+  <h4 style="color:var(--mut);text-transform:uppercase;font-size:13px;letter-spacing:.4px">Missing</h4><ul class="cov" id="cov-m"></ul>
+  <h4 style="color:var(--mut);text-transform:uppercase;font-size:13px;letter-spacing:.4px">Sources</h4><ul class="srcs" id="srcs"></ul>
+  <p class="mut">Notes last written 5 Dec 2026. Open source: <a href="https://github.com/princ09/insurance-rag-chatbot">github.com/princ09/insurance-rag-chatbot</a></p>
+ </div>
+</main>
+<script src="study-data.js"></script>
+<script>
+const $=(id)=>document.getElementById(id), esc=(s)=>String(s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+function chapterHtml(c){
+  const q=c.quiz.map((x,i)=>`<div class="q" data-a="${x.a}"><p>Q${i+1}. ${esc(x.q)}</p>`+
+    x.o.map((o,j)=>`<label data-j="${j}"><input type="radio" name="c${c.n}q${i}" value="${j}"> ${esc(o)}</label>`).join('')+
+    `<div class="why">Answer: ${esc(x.o[x.a])} - ${esc(x.why)}</div></div>`).join('');
+  return `<details class="ch"><summary><span class="num">${c.n}</span> ${esc(c.t)} <span class="cnt">${c.quiz.length} questions</span></summary>
+   <div class="chbody">
+    <h4>Notes (English)</h4>${c.en.map(p=>`<p>${esc(p)}</p>`).join('')}
+    <h4>मुख्य बातें (हिंदी)</h4><ul>${c.hi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+    <h4>मुख्य मुद्दे (मराठी)</h4><ul>${c.mr.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+    <h4>Practice questions</h4>${q}
+   </div></details>`;
+}
+$('sections').innerHTML=window.STUDY.sections.map(s=>
+  `<div class="panel sec"><h2>${esc(s.title)}</h2>${s.chapters.map(chapterHtml).join('')}</div>`).join('');
+$('cov-c').innerHTML=window.STUDY.coverage.covered.map(x=>`<li>${esc(x)}</li>`).join('');
+$('cov-p').innerHTML=window.STUDY.coverage.partial.map(x=>`<li>${esc(x)}</li>`).join('');
+$('cov-m').innerHTML=window.STUDY.coverage.missing.map(x=>`<li>${esc(x)}</li>`).join('');
+$('srcs').innerHTML=window.STUDY.sources.map(x=>`<li>${esc(x)}</li>`).join('');
+document.addEventListener('change',e=>{
+  const inp=e.target; if(inp.type!=='radio')return;
+  const q=inp.closest('.q'); if(q.classList.contains('done'))return;
+  q.classList.add('done'); const a=+q.dataset.a;
+  q.querySelectorAll('label').forEach(l=>{const j=+l.dataset.j; if(j===a)l.classList.add('correct');});
+  if(+inp.value!==a)inp.closest('label').classList.add('wrong');
+});
+</script></body></html>
